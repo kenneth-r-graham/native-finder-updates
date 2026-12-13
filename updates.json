@@ -3,11 +3,6 @@
     "native-finder@dev.local": {
       "updates": [
         {
-          "version": "0.18.32",
-          "update_link": "https://github.com/kenneth-r-graham/native-finder-updates/releases/download/v0.18.32/0c325c4dc8cd4274af2e-0.18.32.xpi",
-          "update_hash": "sha256:8b538b26471934bb6c9882364d5b8985c3ae8b885618869ad675e8f7171777c1"
-        },
-        {
           "version": "0.18.33",
           "update_link": "https://github.com/kenneth-r-graham/native-finder-updates/releases/download/v0.18.33/0c325c4dc8cd4274af2e-0.18.33.xpi",
           "update_hash": "sha256:15904c1c0b1000513ba0d011fadd2fa6018a546df4b2e2814babfad0fc2cce80"
@@ -51,6 +46,11 @@
           "version": "0.18.41",
           "update_link": "https://github.com/kenneth-r-graham/native-finder-updates/releases/download/v0.18.41/0c325c4dc8cd4274af2e-0.18.41.xpi",
           "update_hash": "sha256:d7d05ff676085eec8de272f46d9ccb682ea5b0a0573a3475aa88f892b4387f00"
+        },
+        {
+          "version": "0.18.45",
+          "update_link": "https://github.com/kenneth-r-graham/native-finder-updates/releases/download/v0.18.45/0c325c4dc8cd4274af2e-0.18.45.xpi",
+          "update_hash": "sha256:3dd448bdf3e0afedd7b2fb0c02a07ba77ae0d775facfb30ae6a3e05e1e21909d"
         }
       ]
     }
